@@ -1,0 +1,31 @@
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 序\hspace {1em}四
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷一　故事一\hspace {1em}五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷二　故事二\hspace {1em}十四
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷三　辨證一\hspace {1em}十八
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷四　辨證二\hspace {1em}二十八
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷五　樂律一\hspace {1em}三十三
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷六　樂律二\hspace {1em}五十一
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷七　象數一\hspace {1em}五十四
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷八　象數二\hspace {1em}七十二
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷九　人事一\hspace {1em}七十七
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十　人事二\hspace {1em}九十二
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十一　官政一\hspace {1em}九十五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十二　官政二\hspace {1em}一百零六
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十三　權智\hspace {1em}一百一十四
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十四　藝文一\hspace {1em}一百二十三
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十五　藝文二\hspace {1em}一百二十九
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十六　藝文三\hspace {1em}一百三十五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十七　書畫\hspace {1em}一百三十七
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十八　技藝\hspace {1em}一百四十五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十九　器用\hspace {1em}一百五十六
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷二十　神奇\hspace {1em}一百六十二
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷二十一　異事異疾附\hspace {1em}一百七十三
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷二十二　謬誤譎詐附\hspace {1em}一百八十五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷二十三　譏謔\hspace {1em}一百八十九
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷二十四　雜誌一\hspace {1em}一百九十四
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷二十五　雜誌二\hspace {1em}二百零五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷二十六　藥議\hspace {1em}二百一十九
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 補筆談卷一\hspace {1em}二百二十八
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 補筆談卷二\hspace {1em}二百四十二
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 補筆談卷三\hspace {1em}二百六十
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 續筆談十一篇\hspace {1em}二百七十八
